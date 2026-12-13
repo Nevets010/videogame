@@ -1,0 +1,60 @@
+Informe del proyecto: Desarrollo de videojuego 2D
+
+#1. Trama del videojuego
+
+El videojuego consiste en una aventura de supervivencia en la que el jugador controla a un soldado que debe avanzar a través de un bosque mientras se enfrenta a diferentes enemigos. Durante el recorrido aparecen zombis, perros infectados y monjas zombis que intentan detenerlo.
+
+El objetivo principal es sobrevivir el mayor tiempo posible, esquivando los obstáculos que se encuentran en el camino y eliminando a los enemigos mediante disparos. A medida que el jugador avanza, el escenario continúa desplazándose y van apareciendo nuevos enemigos, por lo que la dificultad aumenta progresivamente.
+
+El jugador cuenta con tres vidas para completar el recorrido. También obtiene puntos al derrotar enemigos: cada zombi y cada monja zombi otorgan un punto, mientras que cada perro zombi otorga dos puntos. La partida termina cuando se pierden las tres vidas y el juego se reinicia para comenzar nuevamente.
+
+#2. Recursos utilizados
+
+Para desarrollar el videojuego se utilizaron diferentes herramientas y recursos que permitieron construir tanto la parte visual como el funcionamiento del juego.
+
+**Herramientas de desarrollo:
+- Java: lenguaje de programación utilizado para desarrollar la lógica del videojuego.
+- JavaFX: utilizado para crear la ventana del juego, dibujar los personajes, mostrar los escenarios y controlar las animaciones.
+- Maven: herramienta utilizada para administrar el proyecto y ejecutar la aplicación.
+- Visual Studio Code:** entorno de desarrollo utilizado para escribir y modificar el código.
+
+**Recursos gráficos
+
+Se utilizaron imágenes en formato PNG y WebP para representar los diferentes elementos del videojuego. Entre estos recursos se encuentran:
+
+- Sprite del soldado, utilizado como personaje principal.
+- Sprites de zombis, perros zombis y monjas zombis para representar a los enemigos.
+- Imágenes de árboles y arbustos para crear los obstáculos del bosque.
+- Imagen de fondo de pasto para representar el escenario.
+- Sprite de un corazón para representar las vidas disponibles.
+- Sprite de una moneda para representar la puntuación.
+
+También se utilizaron sprites con diferentes posiciones para darle movimiento a los personajes y conseguir que sus desplazamientos se vieran más naturales.
+
+#3. Descripción de los personajes
+
+*Soldado (personaje principal)**
+
+Es el personaje que controla el jugador durante toda la partida. Puede desplazarse en ocho direcciones utilizando las teclas W, A, S y D. También puede disparar hacia arriba, abajo, izquierda y derecha utilizando las teclas de dirección. Su objetivo es sobrevivir y eliminar a los enemigos que aparecen durante el recorrido.
+
+**Zombi soldado**
+
+Es uno de los enemigos principales del videojuego. Persigue al jugador mientras intenta alcanzarlo. Puede ser eliminado utilizando los disparos del personaje principal y, al derrotarlo, se obtiene un punto.
+
+**Perro zombi**
+
+Es un enemigo con un tamaño ligeramente menor que el de los demás personajes. Representa una amenaza adicional porque puede perseguir al jugador. Al eliminarlo se obtienen dos puntos, por lo que tiene un valor mayor dentro de la puntuación del juego.
+
+**Monja zombi**
+
+Es otro de los enemigos que aparecen durante la partida. Al igual que el zombi soldado, persigue al personaje principal y debe ser eliminado mediante disparos. Tiene las mismas dimensiones que el zombi soldado y otorga un punto al ser derrotada.
+
+#4. Conclusiones
+
+Durante el desarrollo de este proyecto aprendimos a aplicar diferentes conocimientos de programación orientada a objetos, especialmente en la creación y organización de clases para representar los personajes, enemigos, proyectiles y obstáculos del videojuego.
+
+Uno de los retos más grandes fue conseguir que los elementos del juego funcionaran correctamente al mismo tiempo. Por ejemplo, implementar las colisiones entre el personaje y los obstáculos, permitir que el jugador pudiera desplazarse sin atravesar los árboles y arbustos, y lograr que los enemigos persiguieran al personaje sin afectar el funcionamiento de los demás elementos.
+
+Otro aspecto que presentó dificultad fue implementar el desplazamiento del escenario y hacer que aparecieran nuevos enemigos conforme el jugador avanzaba. También fue necesario trabajar en las animaciones de los personajes para que sus movimientos se vieran mejor y no fueran simplemente imágenes estáticas.
+
+En general, el proyecto nos permitió comprender mejor cómo funciona la lógica de un videojuego, desde el movimiento de los personajes hasta el control de las vidas, la puntuación y las colisiones. Aunque hubo dificultades durante el desarrollo, resolver cada problema permitió mejorar el funcionamiento del juego y obtener un resultado más completo.
